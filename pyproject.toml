@@ -39,7 +39,7 @@ cli = [
 
 [dependency-groups]
 tests = [
-    "filelock==4.3.2",
+    "filelock==4.3.3",
     "pytest==9.2.0",
     "pytest-xdist==3.8.0",
     "syrupy==7.0.3"
