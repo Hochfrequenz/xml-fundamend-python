@@ -41,7 +41,7 @@ cli = [
 tests = [
     "filelock==4.3.3",
     "pytest==9.2.0",
-    "pytest-xdist==3.8.0",
+    "pytest-xdist==3.9.0",
     "syrupy==7.0.4"
 ]
 lint = [
