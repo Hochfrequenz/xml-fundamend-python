@@ -45,7 +45,7 @@ tests = [
     "syrupy==7.0.4"
 ]
 lint = [
-    "ruff==0.17.7"
+    "ruff==0.17.8"
 ]
 type_check = [
     "mypy==2.4.1",
