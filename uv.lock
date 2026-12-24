@@ -9,7 +9,7 @@ resolution-markers = [
 
 [[package]]
 name = "ahbicht"
-version = "2.2.2"
+version = "2.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "efoli" },
@@ -17,9 +17,9 @@ dependencies = [
     { name = "pydantic" },
     { name = "pytz" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/6d/5f/57c3c8428674ea5548a30e3d0be3443483171c1ffe0a580535e027988a3f/ahbicht-2.2.2.tar.gz", hash = "sha256:0ba6c89f9d480f9969c8bc201b33640b6e5aad3bba94566d2ae65b6dfb2ea639", size = 2126963, upload-time = "2026-10-26T22:27:46.965Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/25/f9/7ccd093f8b81984a4a5da5f117da3aefb5d4973d8e9546d607825e2e4c95/ahbicht-2.4.0.tar.gz", hash = "sha256:50571b1ab8189701a45fae7e72b7dc8f4a84059c6f4575b4f85c32b7b8c0b170", size = 2127961, upload-time = "2026-12-16T23:40:05.862Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8b/e8/db954efa363ef5a1deb4229ba0191045edb16e0f95a18ab68c42255e97ef/ahbicht-2.2.2-py3-none-any.whl", hash = "sha256:9c112a3caec911212a2c4b5eb2c71d6b7fa84a91398c8bd4ff4bfffc9e5e9724", size = 365206, upload-time = "2026-10-26T22:27:45.73Z" },
+    { url = "https://files.pythonhosted.org/packages/44/d1/5b382ad19b532c232c05f93c85368d3a25293b12c78fef5637df801bbff4/ahbicht-2.4.0-py3-none-any.whl", hash = "sha256:a86e6d650751cd9c412a44faeb9ede3d958b39784a0198dca26e084034ad665d", size = 366390, upload-time = "2026-12-16T23:40:04.845Z" },
 ]
 
 [[package]]
