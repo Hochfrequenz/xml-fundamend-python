@@ -48,7 +48,7 @@ lint = [
     "ruff==0.17.8"
 ]
 type_check = [
-    "mypy==2.4.1",
+    "mypy==2.5.0",
     {include-group = "tests"}
 ]
 spell_check = [
