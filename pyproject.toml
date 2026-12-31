@@ -42,7 +42,7 @@ tests = [
     "filelock==4.7.0",
     "pytest==9.2.0",
     "pytest-xdist==3.9.0",
-    "syrupy==7.0.4"
+    "syrupy==8.0.1"
 ]
 lint = [
     "ruff==0.17.8"
